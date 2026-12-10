@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/twin-rule?ref=github)
 
-![Twin Rule template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a21018-afbd-712f-96d8-f39bacdbfd1d/1796192167754.webp)
+![Twin Rule](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a21018-afbd-712f-96d8-f39bacdbfd1d/1796192167754.webp)
 
 [Download the sample PDF](twin-rule.pdf)
 
