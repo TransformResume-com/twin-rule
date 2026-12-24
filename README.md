@@ -16,6 +16,14 @@ A clean one-page resume in a classic serif, made for students, graduates and fir
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A clean one-page resume in a classic serif, made for students, graduates and first-time job seekers.
+
+## Keywords
+
+Twin Rule resume template, Twin Rule resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
